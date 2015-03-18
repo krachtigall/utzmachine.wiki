@@ -16,7 +16,7 @@ Out of scope is the actual playback, which is managed by a presupposed soundsyst
 
 **User**: Performing live music with other users.
 
-**Maintainer**: Setting up the utz-machine in locality and resolving errors and misbehavior.
+**Maintainer**: Setting up the utz-machine in locality and resolving ongoing errors and misbehavior.
 
 **Developer**: Developing the hard- and software and searching for new ways of interfacing and sound creation.
 
