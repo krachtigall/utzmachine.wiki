@@ -23,7 +23,6 @@ Out of scope is the actual playback, which is managed by a presupposed soundsyst
 **Sounddesigner**: Tuning software system for wicked sounds.
 
 #3. The Technology Used
-
 ## What technology requirements are there for this system?
 
 As this has to be a live capable sound system, it has to be a low latency system. Being on the road requires  robust construction and moderate size.
