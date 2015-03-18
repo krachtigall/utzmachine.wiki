@@ -1,0 +1,24 @@
+#1. Purpose and Scope
+
+## What is the overall scope and goal?
+The UTZmachine brings party guests together by creating music in cooperation. It rejects the common performance hierarchy of demonstration workers and consumers by disposing control to the audience.
+
+## Stakeholders as Who cares?
+Krachtigall as a party collective strives to find new ways of providing sound aside existing capitalist commercialization.
+
+## What is in scope, what is out of scope?
+The main task is provding a hardware-system for creative user-interaction and a corresponding software-system for creating sounds.
+Out of scope is the actual playback, which is managed by a presupposed soundsystem.
+
+#2. The Use Cases
+
+## The primary actors and their general goals
+
+**User**: Performing live music with other users.
+
+**Maintainer**: Setting up the utz-machine in locality and resolving errors and misbehavior.
+
+**Developer**: Developing the hard- and software and searching for new ways of interfacing and sound creation.
+
+**Sounddesigner**: Tuning software system for wicked sounds.
+
