@@ -30,3 +30,4 @@ As this has to be a live capable sound system, it has to be a low latency system
 ## What systems will this system interface with, with what requirements?
 
 The UTZ-machine provides a line output to interface with a PA-system.
+It has to provide a SFTP-Server over an Ethernet-Connection to enable file-exchange.
