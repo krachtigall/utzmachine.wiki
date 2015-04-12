@@ -10,9 +10,9 @@ Krachtigall as a party collective strives to find new ways of providing sound as
 The main task is provding a hardware-system for creative user-interaction and a corresponding software-system for creating sounds.
 Out of scope is the actual playback, which is managed by a presupposed soundsystem.
 
-#2. The Use Cases
+#2. Use Cases
 
-## The primary actors and their general goals
+## Roles and Goals
 
 **User**: Performing live music with other users.
 
@@ -22,7 +22,13 @@ Out of scope is the actual playback, which is managed by a presupposed soundsyst
 
 **Sounddesigner**: Tuning software system for wicked sounds.
 
-#3. The Technology Used
+## User Goals
+
+### Play sample
+
+### Change preset
+
+#3. Technology Used
 ## What technology requirements are there for this system?
 
 As this has to be a live capable sound system, it has to be a low latency system. Being on the road requires  robust construction and moderate size.
