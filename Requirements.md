@@ -1,4 +1,4 @@
-#1. Purpose and Scope
+#1 Purpose and Scope
 
 ## What is it all about?
 The UTZmachine brings party guests together by creating music in cooperation. It rejects the common performance hierarchy of demonstration workers and consumers by disposing control to the audience.
@@ -11,7 +11,7 @@ There are buttons on several different boxes wich trigger the play-back of an as
 
 Focus lies on the development of interfaces for sound creation and algorithms for sound generation. The actual play-back of the generated sound will be handled sketchy.
 
-#2. Roles and Goals
+#2 Roles and Goals
 
 **User**: Performs live music with other users.
 
@@ -27,7 +27,7 @@ Focus lies on the development of interfaces for sound creation and algorithms fo
 
 ### Change preset
 
-#3. Technology Used
+#3 Technology Used
 
 The software is written for Arduino and Raspberry Pi2 in combination with a PureData patch.
 
