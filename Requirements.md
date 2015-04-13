@@ -27,7 +27,7 @@ The software is written for Arduino and Raspberry Pi2 in combination with a Pure
 
 ## Interfaces
 
-The UTZ-machine provides a two channel mono-line output to be connected to a PA-system.
+There is a two channel mono-line output to be connected to a PA-system.
 
 An ethernet connection has to be provided for a SFTP-Server to enable easy file-exchange.
 
