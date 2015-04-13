@@ -21,12 +21,6 @@ Focus lies on the development of interfaces for sound creation and algorithms fo
 
 **[[Sounddesigner]]**: Tunes software system for wicked sounds.
 
-## User Goals
-
-### Play sample
-
-### Change preset
-
 #3 Technology Used
 
 The software is written for Arduino and Raspberry Pi2 in combination with a PureData patch.
