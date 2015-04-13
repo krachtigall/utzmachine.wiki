@@ -6,21 +6,20 @@ The UTZmachine brings party guests together by creating music in cooperation. It
 ## Who cares?
 Krachtigall as a party collective strives to find new ways of providing sound aside existing capitalist commercialization.
 
-## What is in scope?
-The main task is provding a hardware-system for creative user-interaction and a corresponding software-system for creating sounds.
-Out of scope is the actual playback, which is managed by a presupposed soundsystem.
+## What is realized and what is in scope?
+There are buttons on several different boxes wich trigger the play-back of an assigned sample. The UTZmachine can be directly connected to a PA-system.
 
-#2. Use Cases
+Focus lies on the development of interfaces for sound creation and algorithms for sound generation. The actual play-back of the generated sound will be handled sketchy.
 
-## Roles and Goals
+#2. Roles and Goals
 
-**User**: Performing live music with other users.
+**User**: Performs live music with other users.
 
-**Maintainer**: Setting up the utz-machine in locality and resolving ongoing errors and misbehavior.
+**Maintainer**: Sets up the UTZmachine in locality and resolves ongoing errors and misbehavior.
 
-**Developer**: Developing the hard- and software and searching for new ways of interfacing and sound creation.
+**Developer**: Develops the hard- and software and searches for new ways of interfacing and sound creation.
 
-**Sounddesigner**: Tuning software system for wicked sounds.
+**Sounddesigner**: Tunes software system for wicked sounds.
 
 ## User Goals
 
@@ -29,11 +28,14 @@ Out of scope is the actual playback, which is managed by a presupposed soundsyst
 ### Change preset
 
 #3. Technology Used
-## What technology requirements are there for this system?
 
-As this has to be a live capable sound system, it has to be a low latency system. Being on the road requires  robust construction and moderate size.
+The software is written for Arduino and Raspberry Pi2 in combination with a PureData patch.
 
-## What systems will this system interface with, with what requirements?
+## Interfaces
 
-The UTZ-machine provides a line output to interface with a PA-system.
-It has to provide a SFTP-Server over an Ethernet-Connection to enable file-exchange.
+The UTZ-machine provides a two channel mono-line output to be connected to a PA-system.
+
+An ethernet connection has to be provided for 
+A SFTP-Server has to be provided over an ethernet connection to enable file-exchange.
+
+A standard 3 pin power connection cable delivers the power of maximum 10 Watt.
