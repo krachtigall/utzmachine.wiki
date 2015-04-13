@@ -13,13 +13,13 @@ Focus lies on the development of interfaces for sound creation and algorithms fo
 
 #2 Roles and Goals
 
-**User**: Performs live music with other users.
+**[[User]]**: Performs live music with other users.
 
-**Maintainer**: Sets up the UTZmachine in locality and resolves ongoing errors and misbehavior.
+**[[Maintainer]]**: Sets up the UTZmachine in locality and resolves ongoing errors and misbehavior.
 
-**Developer**: Develops the hard- and software and searches for new ways of interfacing and sound creation.
+**[[Developer]]**: Develops the hard- and software and searches for new ways of interfacing and sound creation.
 
-**Sounddesigner**: Tunes software system for wicked sounds.
+**[[Sounddesigner]]**: Tunes software system for wicked sounds.
 
 ## User Goals
 
