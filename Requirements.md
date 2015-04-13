@@ -4,7 +4,7 @@
 The UTZmachine brings party guests together by creating music in cooperation. It rejects the common performance hierarchy of demonstration workers and consumers by disposing control to the audience.
 
 ## Who cares?
-Krachtigall as a party collective strives to find new ways of providing sound aside existing capitalist commercialization.
+[Krachtigall](http://krachtigall.blogsport.de/) as a party collective strives to find new ways of providing sound aside existing capitalist commercialization.
 
 ## What is realized and what is in scope?
 There are buttons on several different boxes wich trigger the play-back of an assigned sample. The UTZmachine can be directly connected to a PA-system.
