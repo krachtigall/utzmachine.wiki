@@ -32,4 +32,4 @@ The UTZ-machine provides a two channel mono-line output to be connected to a PA-
 An ethernet connection has to be provided for 
 A SFTP-Server has to be provided over an ethernet connection to enable file-exchange.
 
-A standard 3 pin power connection cable delivers the power of maximum 10 Watt.
+A standard 3 pin power connection cable is required for providing the power of maximum 10 Watt.
