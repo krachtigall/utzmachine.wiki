@@ -1,7 +1,7 @@
 #1 Purpose and Scope
 
 ## What is it all about?
-The UTZmachine brings party guests together by creating music in cooperation. It rejects the common performance hierarchy of demonstration workers and consumers by disposing control to the audience.
+The UTZmachine is an electronic instrument that can be played by multiple people at the same time. It rejects the common performance hierarchy of demonstration workers and consumers by disposing control to the audience.
 
 ## Who cares?
 [Krachtigall](http://krachtigall.blogsport.de/) as a party collective strives to find new ways of providing sound aside existing capitalist commercialization.
